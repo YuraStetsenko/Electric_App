@@ -44,3 +44,5 @@ compile_commands.json
 
 # NuGet / packages if not needed in repo
 packages/
+
+external/
